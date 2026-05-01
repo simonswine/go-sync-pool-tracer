@@ -1,0 +1,3 @@
+go-sync-pool-tracer
+probe_bpf*.go
+probe_bpf*.o
